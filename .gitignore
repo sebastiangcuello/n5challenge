@@ -1,0 +1,56 @@
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# .NET / Visual Studio
+.vs/
+*.sln.DotSettings.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+bin/
+obj/
+out/
+TestResults/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.history/
+.ionide/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log*
+lerna-debug.log*
+
+# React / Vite
+dist/
+dist-ssr/
+*.local
+
+# Environment Variables
+
+# Docker
+docker-compose.override.yml
+
+# Testing
+coverage/
+
+# JetBrains
+.idea/
+*.iws
+*.iml
+*.ipr
