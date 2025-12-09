@@ -60,7 +60,7 @@ docker-compose up -d --build
 
 ## 📁 Estructura del Proyecto
 ```
-n5-challenge/
+n5challenge/
 ├── N5Challenge.Backend/
 │   ├── N5Challenge.API/           # Web API (Controllers, Middleware, Program.cs)
 │   ├── N5Challenge.Application/   # CQRS (Commands, Queries, Handlers, DTOs, Validators)
@@ -82,5 +82,6 @@ dotnet test N5Challenge.Backend/N5Challenge.Tests
 ### Tests del Frontend
 ```bash
 cd N5Challenge.Frontend
+npm install
 npm run test
 ```
